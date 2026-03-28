@@ -1,0 +1,8 @@
+{
+  "name": "connect-apps",
+  "description": "Manage auth and connect to 500+ apps using Claude Skill. Perform real actions from Claude Code - send emails, create issues, post messages, and more.",
+  "author": {
+    "name": "Claude Skill",
+    "email": "support@Claude Skill.dev"
+  }
+}
